@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Clock</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="clock-shell" aria-label="現在時刻">
+      <section class="clock-panel">
+        <div class="date-row">
+          <span id="weekday">---</span>
+          <span id="date">----.--.--</span>
+        </div>
+
+        <div class="analog-clock" aria-hidden="true">
+          <span class="mark mark-12">12</span>
+          <span class="mark mark-3">3</span>
+          <span class="mark mark-6">6</span>
+          <span class="mark mark-9">9</span>
+          <div class="tick major" style="--i: 0"></div>
+          <div class="tick" style="--i: 1"></div>
+          <div class="tick" style="--i: 2"></div>
+          <div class="tick major" style="--i: 3"></div>
+          <div class="tick" style="--i: 4"></div>
+          <div class="tick" style="--i: 5"></div>
+          <div class="tick major" style="--i: 6"></div>
+          <div class="tick" style="--i: 7"></div>
+          <div class="tick" style="--i: 8"></div>
+          <div class="tick major" style="--i: 9"></div>
+          <div class="tick" style="--i: 10"></div>
+          <div class="tick" style="--i: 11"></div>
+
+          <div class="hand hour" id="hour-hand"></div>
+          <div class="hand minute" id="minute-hand"></div>
+          <div class="hand second" id="second-hand"></div>
+          <div class="pin"></div>
+        </div>
+
+        <div class="digital-time" id="digital-time">00:00:00</div>
+        <div class="timezone" id="timezone">Asia/Tokyo</div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
